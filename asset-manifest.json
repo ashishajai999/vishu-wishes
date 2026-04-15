@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/vishu-wishes/static/css/main.6f8f5415.css",
+    "main.js": "/vishu-wishes/static/js/main.5c70558d.js",
+    "static/js/453.692a0140.chunk.js": "/vishu-wishes/static/js/453.692a0140.chunk.js",
+    "index.html": "/vishu-wishes/index.html",
+    "main.6f8f5415.css.map": "/vishu-wishes/static/css/main.6f8f5415.css.map",
+    "main.5c70558d.js.map": "/vishu-wishes/static/js/main.5c70558d.js.map",
+    "453.692a0140.chunk.js.map": "/vishu-wishes/static/js/453.692a0140.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6f8f5415.css",
+    "static/js/main.5c70558d.js"
+  ]
+}
